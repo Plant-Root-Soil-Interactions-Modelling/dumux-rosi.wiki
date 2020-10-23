@@ -9,7 +9,7 @@ A 3D grid of a domain 10*10*52 cm3, with cells of size 2*2*1 cm3 is created by
 
 `s.initializeProblem()`
 
-the optional third argument defines if the domain is periodic in x and y or not
+the optional third argument defines that the domain is periodic in x and y 
 
 ### Make a domain periodic using the .input file
 
