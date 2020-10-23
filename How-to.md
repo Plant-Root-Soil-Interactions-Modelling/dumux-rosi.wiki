@@ -27,7 +27,7 @@ First define the Periodic parameter in the .input File, then use the .input file
 
 `s = RichardsWrapper(RichardsSP())`
 
-`s.initialize(["", "b2_3d.input"])`
+`s.initialize(["", "test.input"])`
 
 `s.createGridFromInput("Soil")`
 
