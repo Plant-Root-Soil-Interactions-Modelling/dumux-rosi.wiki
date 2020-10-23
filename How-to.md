@@ -6,8 +6,7 @@ A 3D grid of a domain 10*10*52 cm3, with cells of size 2*2*1 cm3 is created by
 `N = 53  # z - resolution`
 
 `s.createGrid([-5., -5., -53.], [5., 5., 0.], [5, 5, N], periodic = True)  # [cm]`
-
-`s.initializeProblem()`
+s.initializeProblem()`
 
 the optional third argument defines if the domain is periodic in x and y or not
 
