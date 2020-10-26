@@ -33,7 +33,7 @@ First define the Periodic parameter in the .input File, then use the .input file
 
 `s.initializeProblem()`
 
-###Define van Genuchten parameters for several soil layers
+### Define van Genuchten parameters for several soil layers
 
 ` sand = [0.045, 0.43, 0.15, 3, 1000]` 
 
@@ -53,7 +53,7 @@ Then set the van Genuchten parameters
 
 ` s.initializeProblem()` 
 
-###Define van Genuchten parameters for several soil layers in the input file
+### Define van Genuchten parameters for several soil layers in the input file
 
 ` [Soil.VanGenuchten]` 
 
@@ -76,7 +76,7 @@ Then set the van Genuchten parameters
 
 ` Number = 2 2 1 1` 
 
-###Set soil initial condition as hydrostatic equilibrium
+### Set soil initial condition as hydrostatic equilibrium
 
 in the input file: 
 
