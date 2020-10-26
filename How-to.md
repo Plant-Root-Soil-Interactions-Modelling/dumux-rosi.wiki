@@ -32,3 +32,28 @@ First define the Periodic parameter in the .input File, then use the .input file
 `s.createGridFromInput("Soil")`
 
 `s.initializeProblem()`
+
+###Define van Genuchten parameters for several soil layers
+` sand = [0.045, 0.43, 0.15, 3, 1000]` 
+` loam = [0.08, 0.43, 0.04, 1.6, 50]` 
+First define and initialise your soil problem, e.g., 
+` s = RichardsWrapper(RichardsSP())` 
+` s.initialize()` 
+Then define soil layers by material numbers and their bottom and upper depth
+` s.setLayersZ([2, 2, 1, 1], [-200., -50., -50., 0.])  # sample points ([1], [cm])` 
+Then set the van Genuchten parameters 
+` s.initializeProblem()` 
+
+###Define van Genuchten parameters for several soil layers in the input file
+` [Soil.VanGenuchten]` 
+` # Sand over Loam`  
+` Qr = 0.045 0.08`   	 
+` Qs = 0.43 0.43` 
+` Alpha =  0.15 0.04 # [1/cm]`  
+` N =  3 1.6` 
+` Ks = 1000 50 # [cm/d]`  	
+
+` [Soil.Layer]` 
+` Z = -2 -0.5 -0.5 0` 
+` Number = 2 2 1 1` 
+
