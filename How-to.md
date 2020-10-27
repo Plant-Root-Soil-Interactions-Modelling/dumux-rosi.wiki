@@ -45,6 +45,8 @@ First define and initialise your soil problem, e.g.,
 
 ` s.initialize()` 
 
+` s.setVGParameters([sand, loam])`
+
 Then define soil layers by material numbers and their bottom and upper depth
 
 ` s.setLayersZ([2, 2, 1, 1], [-200., -50., -50., 0.])  # sample points ([1], [cm])` 
