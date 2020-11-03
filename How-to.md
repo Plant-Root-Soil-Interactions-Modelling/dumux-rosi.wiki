@@ -80,7 +80,7 @@ Then set the van Genuchten parameters
 
 ### Set soil initial condition as hydrostatic equilibrium
 
-in the input file: 
+in the input file we give a look up table with two sample points (in between linear interpolation is used): 
 
 ` [Soil.IC]` 
 
