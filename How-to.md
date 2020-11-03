@@ -1,7 +1,7 @@
 # How to - for the Python binding
 
 ### Make a domain periodic
-A 3D grid of a domain 10\*10\*52 cm$^3$, with cells of size 2\*2\*1 cm3 is created by
+A 3D grid of a domain 10\*10\*52 cm3, with cells of size 2\*2\*1 cm3 is created by
 
 `N = 53  # z - resolution`
 
