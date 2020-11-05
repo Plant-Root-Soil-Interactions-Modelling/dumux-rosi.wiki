@@ -1,19 +1,37 @@
 # The new upcoming folder structure...
 
-## cpp
+## cpp/
 examples in C++
 
-## python
-examples using the dumux-rosi Python binding 
+## python/
+Examples using the dumux-rosi Python binding are organised in three sub folders regarding their simulation domain (soil, roots, or coupled).
 
-## doc
+### soil
+bulk soil only (e.g. water and or solute transport)
+
+### roots
+root system only (e.g. water or hormone movement within the xylem)
+
+### coupled
+root soil interaction models 
+
+### modelparameter
+CPlantBox parameters, plant and root only, common folder for all python scripts
+
+### grids
+various numerical grids (vtp, dgf, msh, ...), common folder for all python scripts
+
+### grid_generation
+scripts for grid generation (TODO) not quite sure what is in there
+
+## doc/
 contains documentation 
 
-## dumux 
+## dumux/
 modifications and additions to DuMux as used in dumux-rosi (usually do not touch)
 
-## test
+## test/
 will contain python scripts that (unit tests and integration tests)
 
-## scripts 
+## scripts/
 contains small scripts (e.g. shell scripts, paraview scripts, ...)
