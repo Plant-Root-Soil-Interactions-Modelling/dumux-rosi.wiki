@@ -41,4 +41,4 @@ Modifications and additions to DuMux as used in dumux-rosi (usually do not touch
 Will contain python scripts that (unit tests and integration tests)
 
 ## scripts/
-contains small scripts (e.g. shell scripts, paraview scripts, ...)
+Contains small scripts (e.g. shell scripts, paraview scripts, ...)
