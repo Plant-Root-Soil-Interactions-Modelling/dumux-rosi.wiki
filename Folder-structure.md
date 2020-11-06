@@ -4,25 +4,27 @@
 examples in C++
 
 ## python/
-Examples using the dumux-rosi Python binding are organised in three sub folders regarding their simulation domain (soil, roots, or coupled).
+Examples that are using the dumux-rosi Python binding. They are organized in three sub folders regarding their simulation domain (soil, roots, or coupled):
 
-### soil
-bulk soil only (e.g. water and or solute transport)
+* soil/ 			
 
-### roots
-root system only (e.g. water or hormone movement within the xylem)
+  bulk soil only (e.g. water and or solute transport)
 
-### coupled
-root soil interaction models 
+* roots/ 			
+  
+  root system only (e.g. water or hormone movement within the xylem)
 
-### modelparameter
-CPlantBox parameters, plant and root only, common folder for all python scripts
+* coupled/		
 
-### grids
-various numerical grids (vtp, dgf, msh, ...), common folder for all python scripts
+  root soil interaction models 
 
-### grid_generation
-scripts for grid generation (TODO) not quite sure what is in there
+Additionally, folders for common resources are: 
+
+modules/		the Python modules of dumux-rosi: auxiliary tools (vtk, rsml, ...), the Python part of the XylemFlux class, and the Python part of the DuMux bindings
+
+grid_generation		scripts for grid generation (TODO) not quite sure what is in there
+
+## grids/			numerical grids (vtp, dgf, msh, ...)
 
 ## doc/
 contains documentation 
