@@ -1,7 +1,58 @@
 # The new upcoming folder structure...
 
 ## cpp/
-Examples in C++
+Python binding code and examples in C++
+
+* python_binding/
+
+  the C++ part of the dumux-rosi Python binding (Python part is in python/modules/)
+
+* roots_1p/
+
+  water movement in root systems (no soil)
+
+* roots_1pnc/ 
+
+  water and solute movement in root systems (no soil)
+
+* soil_richards/
+
+  water movement in soil (no root system)
+
+* soil_richardsnc/
+
+  water and solute movement in soil (no root system)
+
+* soil_tracer/
+  
+  solute movement under a given flow field (no root system)
+
+* coupled_1p_richards/
+
+  water movement in root-soil system (uses roots_1p/ and soil_richards/)
+
+* coupled_1pnc_richards/
+
+  water movement in root-soil system, additionally solute or hormone movement within the roots (uses roots_1pnc/ and soil_richards/)
+
+* coupled_1pnc_richardsnc/
+
+  water and solute movement in root-soil system (uses roots_1pnc/ and soil_richardsnc/)
+
+The sub-folders of the examples:
+
+* python/
+
+  scripts to run and post process the examples
+
+* input/
+
+  the DuMux input files
+
+* modelparameter/
+
+  CPlantBox parameters, that are used in the examples
+
 
 ## python/
 Examples that are using the dumux-rosi Python binding. They are organized in three sub folders regarding their simulation domain (soil, roots, or coupled):
