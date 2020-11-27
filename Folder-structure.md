@@ -77,7 +77,7 @@ Additional folders for common resources:
 
 * modules/	
 	
-  the Python modules of dumux-rosi: auxiliary tools (vtk, rsml, ...), the Python part of the XylemFlux class, and the Python part of the DuMux bindings
+  the Python modules of dumux-rosi: the Python part of the DuMux bindings, simply Python finite volume solvers.  Auxiliary tools that are are also usefull for CPlantBox (eg. working with vtk, rsml, or Python part of the XylemFlux class) are locaed in CPlantBox/src/python_modules.
 
 ## applications/
 
