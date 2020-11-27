@@ -39,6 +39,10 @@ Python binding code and examples in C++
 
   water and solute movement in root-soil system (uses roots_1pnc/ and soil_richardsnc/)
 
+* modelparameter/
+
+  CPlantBox parameters, that are used in the examples (in the old deprecated format), the new xml format is located in CPlantBox/modelparameter
+
 The sub-folders of the examples:
 
 * python/
@@ -49,9 +53,9 @@ The sub-folders of the examples:
 
   the DuMux input files
 
-* modelparameter/
+* grids/
 
-  CPlantBox parameters, that are used in the examples
+  numerical grids (dgf, vtp, vtu, ...) used in the examples
 
 
 ## python/
