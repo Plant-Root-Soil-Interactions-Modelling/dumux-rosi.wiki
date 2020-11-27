@@ -75,6 +75,14 @@ Additional folders for common resources:
 	
   the Python modules of dumux-rosi: auxiliary tools (vtk, rsml, ...), the Python part of the XylemFlux class, and the Python part of the DuMux bindings
 
+## applications/
+
+Applications and auxiliary scripts
+
+* suf/
+
+  scripts for calculating the surface uptake fraction, and equivalent soil potential
+
 * grid_generation/
 	
   scripts for grid generation (TODO) not quite sure what is in there
