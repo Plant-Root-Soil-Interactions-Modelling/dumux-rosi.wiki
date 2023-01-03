@@ -99,3 +99,29 @@ in Python:
 ` s.createGrid(min_b, max_b, cell_number, periodic)  # [cm], grid has to created before setting equilibrium to "True" in initial conditions` 
 
 ` s.setHomogeneousIC(initial, True)  # cm pressure head, equilibrium` 
+
+# How to - for the jülich supercomputer
+To install and run CPlantBox on a Jülich supercomputer (juwels or jureca), run the following commands:
+
+```
+module --force purge
+module load Stages/2020
+module load GCC/10.3.0
+module load ParaStationMPI/5.4.10-1
+module load GCCcore/.10.3.0
+module load Python/3.8.5
+module load OpenCV
+module load CMake
+module load SciPy-Stack
+```
+then, create and activate a conda environment 
+```
+```
+then run the dumux-rosi installation file for JSC, available at:
+https://github.com/Plant-Root-Soil-Interactions-Modelling/dumux-rosi/blob/master/installdrosi_JSC.py
+
+when using dumux-rosi, import plantbox before importing rosi_richards:
+```
+import plantbox
+from rosi_richards import RichardsSP  
+```
