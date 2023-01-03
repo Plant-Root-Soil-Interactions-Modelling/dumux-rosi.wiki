@@ -116,6 +116,8 @@ module load SciPy-Stack
 ```
 then, create and activate a conda environment 
 ```
+conda create -n "cpbenv" python=3.8
+conda activate cpbenv
 ```
 then run the dumux-rosi installation file for JSC, available at:
 https://github.com/Plant-Root-Soil-Interactions-Modelling/dumux-rosi/blob/master/installdrosi_JSC.py
